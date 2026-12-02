@@ -100,8 +100,7 @@ endmodule
 
 ### Simulation Waveforms
 
-
-
+<img width="1920" height="1200" alt="image" src="https://github.com/user-attachments/assets/39a6ad1a-3fce-447f-856a-aa64e1b664a8" />
 
 ## Results
 Successfully designed the 1-bit Full Adder and 4-bit Adder using Verilog HDL.
